@@ -1,21 +1,19 @@
 {
-  "group": {
-    "group_id": -1001234567890,
-    "invite_link": "https://t.me/+AbCdEfGhIjKlMnOpQrStUv",
-    "title": "Demo Growth Group"
+  "api_id": 33965144,
+  "api_hash": "3fc9eb9733df5cbc98af311ec9f2a2b3",
+  "bot_token": "",
+  "session_name": "growth_analytics",
+  "enable_telethon": true,
+  "enable_bot_probe": false,
+  "flood_sleep_threshold": 60,
+  "config_path": "config.json",
+  "output_dir": "reports",
+  "random_seed": 1337,
+  "target": {
+    "group_id": -1006006935699,
+    "invite_link": "https://t.me/autojoinlarprong",
+    "title": "Autojoinlarprong"
   },
-  "profiles": [
-    { "display_name": "Aung Myint Thu",  "username": "aung_myint_thu", "language_hint": "my" },
-    { "display_name": "Thiri Kyaw",      "username": "thiri_kyaw",     "language_hint": "my" },
-    { "display_name": "Nay Lin Htet",    "username": null,             "language_hint": "my" },
-    { "display_name": "Su Su Hlaing",    "username": "susu_hlaing",    "language_hint": "my" },
-    { "display_name": "Kyaw Zin Oo",     "username": "kyawzinoo",      "language_hint": "my" },
-    { "display_name": "Aung Myint Thu",  "username": "aung_alt",       "language_hint": "my" },
-    { "display_name": "Alice Johnson",   "username": "alice_j",        "language_hint": "en" },
-    { "display_name": "Mikhail Petrov",  "username": "mpetrov",        "language_hint": "other" },
-    { "display_name": "Chen Wei",        "username": "chen_wei",       "language_hint": "other" },
-    { "display_name": "Fatima Al-Sayed", "username": "fatima_as",      "language_hint": "other" }
-  ],
   "generation": {
     "stories_per_profile": 5,
     "extra_synthetic_profiles": 2,
