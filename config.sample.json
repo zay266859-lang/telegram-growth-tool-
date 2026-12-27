@@ -1,0 +1,24 @@
+{
+  "group": {
+    "group_id": -1001234567890,
+    "invite_link": "https://t.me/+AbCdEfGhIjKlMnOpQrStUv",
+    "title": "Demo Growth Group"
+  },
+  "profiles": [
+    { "display_name": "Aung Myint Thu",  "username": "aung_myint_thu", "language_hint": "my" },
+    { "display_name": "Thiri Kyaw",      "username": "thiri_kyaw",     "language_hint": "my" },
+    { "display_name": "Nay Lin Htet",    "username": null,             "language_hint": "my" },
+    { "display_name": "Su Su Hlaing",    "username": "susu_hlaing",    "language_hint": "my" },
+    { "display_name": "Kyaw Zin Oo",     "username": "kyawzinoo",      "language_hint": "my" },
+    { "display_name": "Aung Myint Thu",  "username": "aung_alt",       "language_hint": "my" },
+    { "display_name": "Alice Johnson",   "username": "alice_j",        "language_hint": "en" },
+    { "display_name": "Mikhail Petrov",  "username": "mpetrov",        "language_hint": "other" },
+    { "display_name": "Chen Wei",        "username": "chen_wei",       "language_hint": "other" },
+    { "display_name": "Fatima Al-Sayed", "username": "fatima_as",      "language_hint": "other" }
+  ],
+  "generation": {
+    "stories_per_profile": 5,
+    "extra_synthetic_profiles": 2,
+    "seed": 1337
+  }
+}
