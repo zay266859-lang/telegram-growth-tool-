@@ -1,0 +1,46 @@
+name: growth-report
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: '0 6 * * *'
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Prepare config (mock mode)
+        run: cp config.sample.json config.json
+
+      - name: Run growth report
+        env:
+          ENABLE_TELETHON: '0'
+          ENABLE_BOT_PROBE: '0'
+          CONFIG_PATH: config.json
+          OUTPUT_DIR: reports
+          RANDOM_SEED: '1337'
+          LOG_LEVEL: INFO
+        run: python main.py
+
+      - name: Upload report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: growth-report-${{ github.run_number }}
+          path: reports/
+          retention-days: 30
+          if-no-files-found: warn
